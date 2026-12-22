@@ -1,0 +1,8 @@
+module TDMResearchSDK {
+    umbrella header "TDMResearchSDK/TDMResearchSDK.h"
+    export *
+    module * { export * }
+    link framework "Foundation"
+    link framework "UIKit"
+    link framework "SystemConfiguration"
+}

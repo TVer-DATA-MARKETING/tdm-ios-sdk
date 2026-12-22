@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "version": "1.0.1",
+  "created_utc": "2026-12-22T01:41:40.675936+00:00",
+  "source_commit": "47b8e8bce88be35a2f23db618a5f3110b6f19767",
+  "source_status": "",
+  "source_dirty": false,
+  "source_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "xcode": "Xcode 15.4\nBuild version 15F31d",
+  "minimum_ios": {
+    "device": "9.0",
+    "simulator": "14.0"
+  },
+  "privacy_issues": [],
+  "runtime_tests_performed": false,
+  "binary_checks": {
+    "simulator": {
+      "architectures": [
+        "arm64",
+        "x86_64"
+      ],
+      "minimum_os": "14.0",
+      "object_records": 122
+    },
+    "device": {
+      "architectures": [
+        "arm64"
+      ],
+      "minimum_os": "9.0",
+      "object_records": 61
+    }
+  }
+}
