@@ -1,0 +1,7 @@
+{
+  "environment": "production",
+  "branch": "release_master_1582",
+  "version": "1.0.1",
+  "source_commit": "47b8e8bce88be35a2f23db618a5f3110b6f19767",
+  "package_checksums_sha256": "fc5f29217a5c5144f1236745e7840ed4687097e326cd02d7679a1a1dc74e1adf"
+}
